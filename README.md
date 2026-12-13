@@ -64,6 +64,7 @@ Use the categories to build a shortlist, then compare current pricing, supported
 - [Close](https://close.com/) - CRM and sales communication platform for managing leads, pipelines, calls, email, and sales workflows.
 - [GoHighLevel](https://www.gohighlevel.com/) - CRM and marketing platform for agencies and businesses, including lead management and campaign workflows.
 - [HubSpot](https://www.hubspot.com/) - CRM platform with sales, marketing, service, content, and operations tools.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - CRM and customer acquisition platform for market monitoring, approved LinkedIn scheduling, prospect qualification by offer, and sales opportunity tracking via a hosted MCP connector with OAuth.
 - [Pipedrive](https://www.pipedrive.com/) - Sales CRM focused on pipeline management, activities, deals, and team sales workflows.
 - [Salesforce](https://www.salesforce.com/) - CRM and customer-platform ecosystem with sales, service, marketing, data, and automation products.
 - [Zoho CRM](https://www.zoho.com/crm/) - CRM platform for lead, contact, deal, pipeline, automation, and customer operations.
